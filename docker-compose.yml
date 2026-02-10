@@ -1,8 +1,8 @@
-version: "3.8"
+version: "3.9"
 
 services:
-  openclaw-gateway:
-    image: ghcr.io/openclaw/openclaw:latest
+  gateway:
+    image: ${OPENCLAW_IMAGE:-ghcr.io/openclaw/openclaw:latest}
     container_name: openclaw-gateway
     restart: unless-stopped
     ports:
@@ -14,12 +14,19 @@ services:
       - OPENCLAW_GATEWAY_TOKEN=${OPENCLAW_GATEWAY_TOKEN}
       - LOG_LEVEL=info
     command: ["node", "dist/index.js", "gateway", "--bind", "0.0.0.0", "--port", "18789"]
+    healthcheck:
+      test: ["CMD", "node", "dist/index.js", "health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
 
-  openclaw-cli:
-    image: ghcr.io/openclaw/openclaw:latest
+  cli:
+    image: ${OPENCLAW_IMAGE:-ghcr.io/openclaw/openclaw:latest}
     container_name: openclaw-cli
     depends_on:
-      - openclaw-gateway
+      gateway:
+        condition: service_healthy
     volumes:
       - ./config:/home/node/.openclaw
       - ./workspace:/home/node/.openclaw/workspace
