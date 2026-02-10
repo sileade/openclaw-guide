@@ -1,0 +1,11 @@
+# Secrets
+.env
+.env.backup
+
+# OpenClaw data
+config/
+workspace/
+
+# OS files
+.DS_Store
+Thumbs.db
