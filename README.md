@@ -633,3 +633,28 @@ OpenClaw имеет мощный встроенный планировщик з�
 [27] Google Cloud. (2026). *Setting up OAuth 2.0*. [https://support.google.com/cloud/answer/6158849](https://support.google.com/cloud/answer/6158849)
 
 [28] Google Account Help. (2026). *Sign in with App Passwords*. [https://support.google.com/accounts/answer/185833](https://support.google.com/accounts/answer/185833)
+
+<!-- KANEO-PROCESS-DOCS:START -->
+
+## Управляемая документация Git-портфеля
+
+**Repository:** `openclaw-guide`  
+**Документационная ветка:** `kaneo-processes`
+
+### Назначение repository
+
+Repository `openclaw-guide` является служебным или документальным и не сопоставлен с отдельной карточкой Kaneo. Существующий заголовок README: `Развёртывание персонального AGI: подробный гайд по OpenClaw и MCP-серверам`. Рабочая документация сохраняется, а этот управляемый блок фиксирует место repository в общем Git-контуре.
+
+### Эксплуатационный контроль
+
+- Проверять ветку `kaneo-processes` после каждого обновления документального портфеля.
+- Не создавать дублирующую карточку Kaneo без отдельного решения владельца.
+- Не выполнять force-push; при divergence использовать ручной merge.
+
+### Связи
+
+- Forgejo: https://git.nodkeys.com/ilea/openclaw-guide
+- GitHub: https://github.com/sileade/openclaw-guide
+- Kaneo workspace: https://kaneo.nodkeys.com
+
+<!-- KANEO-PROCESS-DOCS:END -->
