@@ -633,3 +633,21 @@ OpenClaw имеет мощный встроенный планировщик з�
 [27] Google Cloud. (2026). *Setting up OAuth 2.0*. [https://support.google.com/cloud/answer/6158849](https://support.google.com/cloud/answer/6158849)
 
 [28] Google Account Help. (2026). *Sign in with App Passwords*. [https://support.google.com/accounts/answer/185833](https://support.google.com/accounts/answer/185833)
+
+<!-- audit-2026-12-16:start -->
+## 🔎 Состояние репозитория (аудит 16.12.2026)
+
+| Параметр | Значение |
+|---|---|
+| Статус | Гайд (публичный): развёртывание персонального AI-ассистента на OpenClaw с локальными моделями и MCP-серверами; скрипт установки, `docker-compose.yml`, пример `.env` |
+| Стек | Shell (1) |
+| Объём | 5 файлов, ~142 строк кода |
+| CI | GitHub Actions не настроены. |
+
+### Известные проблемы и рекомендации
+
+- Гайд от 10.02.2026 — версии OpenClaw и MCP-серверов могли измениться; стоит указать проверенные версии.
+- Секретов в репозитории нет (`.env.example` с плейсхолдерами).
+- На GitHub нет тегов (topics).
+
+<!-- audit-2026-12-16:end -->
